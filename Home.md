@@ -113,3 +113,28 @@ Los 3 sensores activos = desbordamiento inminente.
 Tres ramas en paralelo (OR) detectan las 3 combinaciones físicamente imposibles.
 
 ***
+## 6. Implementación en Software
+
+### 6.1 Simulación — CODESYS V3.5
+
+**Herramienta:** CODESYS Control Win V3 x64 (PLC virtual en PC)
+
+**Pasos realizados:**
+1. Creación del proyecto `TanqueQuimico` con programa `PLC_PRG` en Ladder Diagram (LD)
+2. Declaración de variables B1, B2, B3 (entradas BOOL) y H1–H5 (salidas BOOL)
+3. Programación de los 5 rungs de lógica combinacional
+4. Creación de HMI con switches tipo Toggle para B1/B2/B3 y lámparas de colores para H1–H5
+5. Validación de las 8 combinaciones posibles en modo simulación
+
+**Configuración HMI:**
+
+| Elemento | Variable | Tipo | Color encendido |
+|----------|----------|------|-----------------|
+| Switch B1 | `PLC_PRG.B1` | Toggle (Interruptor de palanca) | — |
+| Switch B2 | `PLC_PRG.B2` | Toggle (Interruptor de palanca) | — |
+| Switch B3 | `PLC_PRG.B3` | Toggle (Interruptor de palanca) | — |
+| Lámpara H1 | `.H1` | Lámpara | Green |
+| Lámpara H2 | `.H2` | Lámpara | Yellow |
+| Lámpara H3 | `.H3` | Lámpara | Red |
+| Lámpara H4 | `.H4` | Lámpara | Blue |
+| Lámpara H5 | `.H5` | Lámpara | Orange |
