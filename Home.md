@@ -37,5 +37,5 @@ El sistema utiliza **3 sensores de nivel** para determinar el estado del tanque 
 | H1 | Nivel correcto | Pin 7 | `%QX0.3` | 🟢 Verde |
 | H2 | Nivel bajo | Pin 8 | `%QX0.4` | 🟡 Amarillo |
 | H3 | Nivel alto / desbordamiento | Pin 12 | `%QX0.5` | 🔴 Rojo |
-| H4 | Tanque vacío | Pin 13 | `%QX0.6` | 🔵 Azul |
-| H5 | Error — sensor defectuoso | Pin 6 | `%QX0.2` | 🟠 Naranja |
+| H4 | Tanque vacío | Pin 13 | `%QX0.6` | ⚪ Blanco |
+| H5 | Error — sensor defectuoso | Pin 6 | `%QX0.2` | 🔵 Azul |
