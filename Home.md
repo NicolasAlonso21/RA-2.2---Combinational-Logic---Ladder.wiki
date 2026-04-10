@@ -195,6 +195,7 @@ Se validaron las 8 combinaciones posibles de sensores tanto en simulación (CODE
 | OpenPLC Editor | v4 | Programación para Arduino |
 | Arduino IDE | 1.8.7 | Carga del runtime al Arduino |
 | Arduino Uno | ATmega328P | Hardware PLC físico |
+| Perplexity | 2026 | Herramienta de apoyo y orientacion |
 
 ***
 
