@@ -89,22 +89,27 @@ El Ladder fue programado en **CODESYS V3.5** (simulación) y **OpenPLC Editor** 
 
 ### Rung 1 — H4 (Tanque Vacío)
 <img width="727" height="156" alt="image" src="https://github.com/user-attachments/assets/f1c49d39-205b-46f6-9fd1-dfdc63cf7c61" />
+
 Los 3 sensores apagados = tanque vacío. Contactos NC en serie.
 
 ### Rung 2 — H2 (Nivel Bajo)
 <img width="693" height="150" alt="image" src="https://github.com/user-attachments/assets/883771bc-1127-41ff-8b73-4baaa38b5d84" />
+
 Solo el sensor del fondo activo = hay poco líquido.
 
 ### Rung 3 — H1 (Nivel Correcto)
 <img width="658" height="156" alt="image" src="https://github.com/user-attachments/assets/723b4cbd-b77f-48c2-b6a0-84bd1449bb91" />
+
 B1 y B2 activos, B3 apagado = nivel normal de operación.
 
 ### Rung 4 — H3 (Nivel Alto)
 <img width="672" height="151" alt="image" src="https://github.com/user-attachments/assets/4a24d964-c2e2-4693-a463-93dd4a42fd95" />
+
 Los 3 sensores activos = desbordamiento inminente.
 
 ### Rung 5 — H5 (Error Sensor)
 <img width="640" height="351" alt="image" src="https://github.com/user-attachments/assets/7bffe403-cd57-481d-b4bf-6d4a656e95ca" />
+
 Tres ramas en paralelo (OR) detectan las 4 combinaciones físicamente imposibles.
 
 ***
