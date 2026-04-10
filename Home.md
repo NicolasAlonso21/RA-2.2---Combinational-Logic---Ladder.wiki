@@ -79,8 +79,11 @@ H3 = B3 · B2 · B1
 
 **H5 — Error sensor** (filas 2, 4, 5, 6):
 ```
-H5 = B2 · NOT(B1) + B3 · NOT(B2) + B3 · NOT(B1)
+H5 = B2 · NOT(B1) + B3 · NOT(B2)
 ```
 
 ***
+## 4. Diagrama Ladder
+
+El Ladder fue programado en **CODESYS V3.5** (simulación) y **OpenPLC Editor** (hardware real con Arduino Uno).
 
