@@ -56,3 +56,31 @@ La regla física fundamental es: si el líquido toca B3 (sensor superior), oblig
 | 6 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | **1** | ❌ Error |
 | 7 | 1 | 1 | 1 | 0 | 0 | **1** | 0 | 0 | Nivel alto |
 
+
+**H4 — Tanque vacío** (fila 0):
+```
+H4 = NOT(B3) · NOT(B2) · NOT(B1)
+```
+
+**H2 — Nivel bajo** (fila 1):
+```
+H2 = NOT(B3) · NOT(B2) · B1
+```
+
+**H1 — Nivel correcto** (fila 3):
+```
+H1 = NOT(B3) · B2 · B1
+```
+
+**H3 — Nivel alto** (fila 7):
+```
+H3 = B3 · B2 · B1
+```
+
+**H5 — Error sensor** (filas 2, 4, 5, 6):
+```
+H5 = B2 · NOT(B1) + B3 · NOT(B2) + B3 · NOT(B1)
+```
+
+***
+
