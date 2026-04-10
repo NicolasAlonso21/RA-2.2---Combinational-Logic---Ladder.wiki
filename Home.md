@@ -136,5 +136,7 @@ Tres ramas en paralelo (OR) detectan las 3 combinaciones físicamente imposibles
 | Lámpara H1 | `.H1` | Lámpara | Green |
 | Lámpara H2 | `.H2` | Lámpara | Yellow |
 | Lámpara H3 | `.H3` | Lámpara | Red |
-| Lámpara H4 | `.H4` | Lámpara | Blue |
-| Lámpara H5 | `.H5` | Lámpara | Orange |
+| Lámpara H4 | `.H4` | Lámpara | White |
+| Lámpara H5 | `.H5` | Lámpara | Blue |
+
+<img width="655" height="353" alt="image" src="https://github.com/user-attachments/assets/2760a9dd-2664-4d3e-9693-6672e0ef903a" />
