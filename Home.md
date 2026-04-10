@@ -167,3 +167,44 @@ VAR
 END_VAR
 ```
 ![IMG_20260409_20330568](https://github.com/user-attachments/assets/151f5151-a751-4534-8dde-dd81168b6620)
+
+## 7. Pruebas y Resultados
+
+Se validaron las 8 combinaciones posibles de sensores tanto en simulación (CODESYS) como en hardware real (Arduino Uno + OpenPLC).
+
+| # | B3 | B2 | B1 | Salida esperada | Resultado CODESYS | Resultado Hardware |
+|---|----|----|-----|-----------------|-------------------|-------------------|
+| 1 | 0 | 0 | 0 | H4 ⚪ Vacío | ✅ | ✅ |
+| 2 | 0 | 0 | 1 | H2 🟡 Bajo | ✅ | ✅ |
+| 3 | 0 | 1 | 1 | H1 🟢 Correcto | ✅ | ✅ |
+| 4 | 1 | 1 | 1 | H3 🔴 Alto | ✅ | ✅ |
+| 5 | 0 | 1 | 0 | H5 🔵 Error | ✅ | ✅ |
+| 6 | 1 | 0 | 0 | H5 🔵 Error | ✅ | ✅ |
+| 7 | 1 | 0 | 1 | H5 🔵 Error | ✅ | ✅ |
+| 8 | 1 | 1 | 0 | H5 🔵 Error | ✅ | ✅ |
+
+**Resultado:** 8/8 combinaciones funcionaron correctamente en ambas plataformas.
+
+***
+
+## 8. Herramientas Utilizadas
+
+| Herramienta | Versión | Uso |
+|-------------|---------|-----|
+| CODESYS | V3.5 | Simulación y HMI |
+| OpenPLC Editor | v4 | Programación para Arduino |
+| Arduino IDE | 1.8.7 | Carga del runtime al Arduino |
+| Arduino Uno | ATmega328P | Hardware PLC físico |
+
+***
+
+## 9. Conclusiones
+
+- La lógica combinacional permite implementar un sistema completo de monitoreo de nivel con solo 3 entradas y 5 salidas.
+- La detección de errores de sensor (H5) es posible mediante la identificación de combinaciones físicamente imposibles.
+- CODESYS permite validar el comportamiento lógico antes de implementar en hardware real.
+- OpenPLC convierte el Arduino Uno en un PLC funcional, ejecutando el Ladder de forma autónoma.
+- Las 8 combinaciones del sistema funcionaron correctamente tanto en simulación como en hardware real.
+
+***
+
