@@ -88,6 +88,8 @@ H5 = B2 · NOT(B1) + B3 · NOT(B2)
 El Ladder fue programado en **CODESYS V3.5** (simulación) y **OpenPLC Editor** (hardware real con Arduino Uno).
 
 ### Rung 1 — H4 (Tanque Vacío)
+<img width="727" height="156" alt="image" src="https://github.com/user-attachments/assets/f1c49d39-205b-46f6-9fd1-dfdc63cf7c61" />
+
 ```
 |---[/B3]---[/B2]---[/B1]---( H4 )---|
 ```
