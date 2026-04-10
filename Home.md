@@ -140,3 +140,30 @@ Tres ramas en paralelo (OR) detectan las 3 combinaciones físicamente imposibles
 | Lámpara H5 | `.H5` | Lámpara | Blue |
 
 <img width="655" height="353" alt="image" src="https://github.com/user-attachments/assets/2760a9dd-2664-4d3e-9693-6672e0ef903a" />
+
+### 6.2 Hardware Real — OpenPLC Editor + Arduino Uno
+
+**Herramienta:** OpenPLC Editor v4 con Arduino Uno (ATmega328P)
+
+**Pasos realizados:**
+1. Creación del proyecto en OpenPLC Editor con lenguaje Ladder Diagram
+2. Declaración de variables con dirección de pin (`AT %IX0.0`, `AT %QX0.3`, etc.)
+3. Redibujado de los 5 rungs idénticos a CODESYS
+4. Configuración del dispositivo: `Arduino Uno`, puerto `COM 12`
+5. Transferencia del programa (`Transfer to PLC` → `Done uploading!`)
+6. Validación física con pulsadores y LEDs en protoboard
+
+**Declaración de variables en OpenPLC:**
+```
+VAR
+    B1  AT %IX0.0 : BOOL;   (* Pin 2  - Sensor fondo *)
+    B2  AT %IX0.1 : BOOL;   (* Pin 3  - Sensor medio *)
+    B3  AT %IX0.2 : BOOL;   (* Pin 4  - Sensor tope  *)
+    H1  AT %QX0.3 : BOOL;   (* Pin 7  - Nivel correcto *)
+    H2  AT %QX0.4 : BOOL;   (* Pin 8  - Nivel bajo    *)
+    H3  AT %QX0.5 : BOOL;   (* Pin 12 - Nivel alto    *)
+    H4  AT %QX0.6 : BOOL;   (* Pin 13 - Vacío         *)
+    H5  AT %QX0.2 : BOOL;   (* Pin 6  - Error         *)
+END_VAR
+```
+![IMG_20260409_20330568](https://github.com/user-attachments/assets/151f5151-a751-4534-8dde-dd81168b6620)
