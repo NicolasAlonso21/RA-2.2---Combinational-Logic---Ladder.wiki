@@ -39,3 +39,20 @@ El sistema utiliza **3 sensores de nivel** para determinar el estado del tanque 
 | H3 | Nivel alto / desbordamiento | Pin 12 | `%QX0.5` | 🔴 Rojo |
 | H4 | Tanque vacío | Pin 13 | `%QX0.6` | ⚪ Blanco |
 | H5 | Error — sensor defectuoso | Pin 6 | `%QX0.2` | 🔵 Azul |
+
+## 3. Diseño Lógico
+### 3.1 Tabla de Verdad
+
+La regla física fundamental es: si el líquido toca B3 (sensor superior), obligatoriamente también toca B2 y B1. Las combinaciones que violan esta regla son físicamente imposibles y activan H5 (error).
+
+| # | B3 | B2 | B1 | H1 | H2 | H3 | H4 | H5 | Descripción |
+|---|----|----|-----|----|----|----|----|-----|-------------|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | **1** | 0 | Tanque vacío |
+| 1 | 0 | 0 | 1 | 0 | **1** | 0 | 0 | 0 | Nivel bajo |
+| 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | **1** | ❌ Imposible |
+| 3 | 0 | 1 | 1 | **1** | 0 | 0 | 0 | 0 | Nivel correcto |
+| 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | **1** | ❌ Imposible |
+| 5 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | **1** | ❌ Imposible |
+| 6 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | **1** | ❌ Imposible |
+| 7 | 1 | 1 | 1 | 0 | 0 | **1** | 0 | 0 | Nivel alto |
+
