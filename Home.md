@@ -110,6 +110,6 @@ Los 3 sensores activos = desbordamiento inminente.
 ### Rung 5 — H5 (Error Sensor)
 <img width="640" height="351" alt="image" src="https://github.com/user-attachments/assets/7bffe403-cd57-481d-b4bf-6d4a656e95ca" />
 
-Tres ramas en paralelo (OR) detectan las 4 combinaciones físicamente imposibles.
+Tres ramas en paralelo (OR) detectan las 3 combinaciones físicamente imposibles.
 
 ***
