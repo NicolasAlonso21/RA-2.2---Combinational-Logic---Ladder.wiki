@@ -87,3 +87,36 @@ H5 = B2 · NOT(B1) + B3 · NOT(B2)
 
 El Ladder fue programado en **CODESYS V3.5** (simulación) y **OpenPLC Editor** (hardware real con Arduino Uno).
 
+### Rung 1 — H4 (Tanque Vacío)
+```
+|---[/B3]---[/B2]---[/B1]---( H4 )---|
+```
+Los 3 sensores apagados = tanque vacío. Contactos NC en serie.
+
+### Rung 2 — H2 (Nivel Bajo)
+```
+|---[/B3]---[/B2]---[ B1]---( H2 )---|
+```
+Solo el sensor del fondo activo = hay poco líquido.
+
+### Rung 3 — H1 (Nivel Correcto)
+```
+|---[/B3]---[ B2]---[ B1]---( H1 )---|
+```
+B1 y B2 activos, B3 apagado = nivel normal de operación.
+
+### Rung 4 — H3 (Nivel Alto)
+```
+|---[ B3]---[ B2]---[ B1]---( H3 )---|
+```
+Los 3 sensores activos = desbordamiento inminente.
+
+### Rung 5 — H5 (Error Sensor)
+```
+|---[ B2]---[/B1]-----------( H5 )---|
+|---[ B3]---[/B2]-------------------|
+|---[ B3]---[/B1]-------------------|
+```
+Tres ramas en paralelo (OR) detectan las 4 combinaciones físicamente imposibles.
+
+***
